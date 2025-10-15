@@ -1,0 +1,14 @@
+C:\Users\sergi\Desktop\Mercole15-Mattina\Mercoledi15-Mattina\bin\Debug\net9.0\Mercoledi15-Mattina.exe
+C:\Users\sergi\Desktop\Mercole15-Mattina\Mercoledi15-Mattina\bin\Debug\net9.0\Mercoledi15-Mattina.deps.json
+C:\Users\sergi\Desktop\Mercole15-Mattina\Mercoledi15-Mattina\bin\Debug\net9.0\Mercoledi15-Mattina.runtimeconfig.json
+C:\Users\sergi\Desktop\Mercole15-Mattina\Mercoledi15-Mattina\bin\Debug\net9.0\Mercoledi15-Mattina.dll
+C:\Users\sergi\Desktop\Mercole15-Mattina\Mercoledi15-Mattina\bin\Debug\net9.0\Mercoledi15-Mattina.pdb
+C:\Users\sergi\Desktop\Mercole15-Mattina\Mercoledi15-Mattina\obj\Debug\net9.0\Mercoledi15-Mattina.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sergi\Desktop\Mercole15-Mattina\Mercoledi15-Mattina\obj\Debug\net9.0\Mercoledi15-Mattina.AssemblyInfoInputs.cache
+C:\Users\sergi\Desktop\Mercole15-Mattina\Mercoledi15-Mattina\obj\Debug\net9.0\Mercoledi15-Mattina.AssemblyInfo.cs
+C:\Users\sergi\Desktop\Mercole15-Mattina\Mercoledi15-Mattina\obj\Debug\net9.0\Mercoledi15-Mattina.csproj.CoreCompileInputs.cache
+C:\Users\sergi\Desktop\Mercole15-Mattina\Mercoledi15-Mattina\obj\Debug\net9.0\Mercoledi15-Mattina.dll
+C:\Users\sergi\Desktop\Mercole15-Mattina\Mercoledi15-Mattina\obj\Debug\net9.0\refint\Mercoledi15-Mattina.dll
+C:\Users\sergi\Desktop\Mercole15-Mattina\Mercoledi15-Mattina\obj\Debug\net9.0\Mercoledi15-Mattina.pdb
+C:\Users\sergi\Desktop\Mercole15-Mattina\Mercoledi15-Mattina\obj\Debug\net9.0\Mercoledi15-Mattina.genruntimeconfig.cache
+C:\Users\sergi\Desktop\Mercole15-Mattina\Mercoledi15-Mattina\obj\Debug\net9.0\ref\Mercoledi15-Mattina.dll
